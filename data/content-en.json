@@ -1,0 +1,685 @@
+{
+  "guides": [
+    {
+      "id": "abcs-of-hiv",
+      "category": "HIV Prevention",
+      "badge": "Core Foundation",
+      "ageGroups": [
+        "15-17",
+        "18-24",
+        "25+"
+      ],
+      "statuses": [
+        "living_with_hiv",
+        "hiv_negative",
+        "prefer_not"
+      ],
+      "sexes": [
+        "all"
+      ],
+      "roles": [
+        "youth_general",
+        "peer_supporter"
+      ],
+      "titleEn": "The ABCs of HIV Prevention & Safer Choices",
+      "summaryEn": "A = Abstinence & delaying sexual debut until ready. B = Being faithful to one mutually faithful partner who knows their status. C = Correct and consistent use of external or internal condoms every time.",
+      "actionEn": "Combine safer choices with regular HIV testing and water-based lubricant to maximize protection.",
+      "titleSn": "ABCs Dzokudzivirira HIV (Abstinence, Be Faithful, Condoms)",
+      "summarySn": "A = Kuzvibata nekumirira kusvika wagadzirira. B = Kuvimbika kumudiwa mumwe chete akavimbika uye akazivisa hutano hwake. C = Kushandisa makondomu nemazvo uye nguva dzose.",
+      "actionSn": "Batanidza nzira idzi nekuongororwa HIV nguva nenguva pamwe nekushandisa water-based lubricant.",
+      "titleNd": "Ama-ABC Okuvikela I-HIV (Abstinence, Be Faithful, Condoms)",
+      "summaryNd": "A = Ukuzibamba lokulinda uze ulungele ucansi. B = Ukuthembeka kumlingani oyedwa othembekileyo owazi isimo sakhe. C = Ukusebenzisa amakhondomu ngendlela eqondileyo ngaso sonke isikhathi.",
+      "actionNd": "Hlanganisa lezi zindlela lokuhlolwa i-HIV njalonjalo kanye lokusebenzisa i-water-based lubricant."
+    },
+    {
+      "id": "uu-tasp-science",
+      "category": "HIV & U=U",
+      "badge": "Treatment as Prevention",
+      "ageGroups": [
+        "15-17",
+        "18-24",
+        "25+"
+      ],
+      "statuses": [
+        "living_with_hiv",
+        "hiv_negative",
+        "prefer_not"
+      ],
+      "sexes": [
+        "all"
+      ],
+      "roles": [
+        "youth_general",
+        "peer_supporter"
+      ],
+      "titleEn": "Early Treatment, TasP & Undetectable = Untransmittable (U=U)",
+      "summaryEn": "Starting ART early (Treatment as Prevention / TasP) protects your immune system and reduces viral load to undetectable levels—meaning zero sexual transmission of HIV.",
+      "actionEn": "Take your daily dose at the same time every day and ask your nurse for your routine viral load check.",
+      "titleSn": "Kutanga Mushonga Nekukasika (TasP) & U=U",
+      "summarySn": "Kutanga ART nekukasika kunochengetedza masoja emuviri uye kunoderedza hutachiona kusvika pasisina njodzi yekutapurira pabonde (U=U).",
+      "actionSn": "Nwa mapiritsi ako panguva imwe chete zuva rega rega uye bvunza mukoti nezveViral Load yako.",
+      "titleNd": "Ukuqala Imithi Masinyane (TasP) & U=U",
+      "summaryNd": "Ukuqala i-ART masinyane kuvikela amasotsha omzimba njalo kwehlisa igciwane lize lingabonakali—okutsho ukuthi ngeke ulidlulisele emacansini (U=U).",
+      "actionNd": "Natha amaphilisi akho ngesikhathi esifanayo nsuku zonke njalo ubuze umongi ngempumela yakho ye-Viral Load."
+    },
+    {
+      "id": "hivst-window-period",
+      "category": "HIV Testing",
+      "badge": "Self-Testing & Accuracy",
+      "ageGroups": [
+        "15-17",
+        "18-24",
+        "25+"
+      ],
+      "statuses": [
+        "living_with_hiv",
+        "hiv_negative",
+        "prefer_not"
+      ],
+      "sexes": [
+        "all"
+      ],
+      "roles": [
+        "youth_general",
+        "peer_supporter"
+      ],
+      "titleEn": "HIV Self-Testing (HIVST) & Understanding the Window Period",
+      "summaryEn": "Oral fluid or blood-prick HIV self-test kits give private results in 15–20 minutes. Because antibodies take time to develop after exposure (the 'window period' of 3 to 12 weeks), a negative test right after risk needs a repeat check.",
+      "actionEn": "Always confirm any reactive (positive) self-test at a clinic, and re-test 6–12 weeks after a recent exposure.",
+      "titleSn": "Kuzviongorora HIV (HIVST) neWindow Period",
+      "summarySn": "Midziyo yekuzviongorora HIV inopa mhinduro mumaminitsi 15–20. Nekuti muviri unotora mavhiki 3 kusvika 12 kugadzira masoja anoratidza HIV (window period), dzokorora kuongororwa kana wabva munjodzi.",
+      "actionSn": "Enda kukiriniki kunosimbisa mhinduro kana self-test yaratidza HIV, uye dzokorora mushure memavhiki 6–12.",
+      "titleNd": "Ukuzihlola I-HIV (HIVST) le-Window Period",
+      "summaryNd": "Izixhobo zokuzihlola i-HIV zinika impumela ngemizuzu engu-15–20. Ngoba umzimba uthatha amaviki angu-3 kusiya kwangu-12 ukwenza amasotsha abonakalayo (window period), phinda uhlolwe nxa usanda kuba sengozini.",
+      "actionNd": "Iya ekiliniki ukuqinisekisa impumela nxa i-self-test ikhombise i-HIV, njalo uphinde uhlolwe ngemva kwamaviki angu-6–12."
+    },
+    {
+      "id": "tb-hiv-coinfection",
+      "category": "HIV & Co-Infections",
+      "badge": "TB Prevention (TPT)",
+      "ageGroups": [
+        "15-17",
+        "18-24",
+        "25+"
+      ],
+      "statuses": [
+        "living_with_hiv",
+        "prefer_not"
+      ],
+      "sexes": [
+        "all"
+      ],
+      "roles": [
+        "youth_general",
+        "peer_supporter"
+      ],
+      "titleEn": "TB Screening & Tuberculosis Preventive Therapy (TPT)",
+      "summaryEn": "Tuberculosis (TB) is the most common serious infection among people living with HIV, yet it is completely preventable and curable. Clinics screen for cough, night sweats, fever, and weight loss at every visit.",
+      "actionEn": "Ask your clinic nurse about TPT (preventive TB medicine) and report any cough lasting more than 2 weeks immediately.",
+      "titleSn": "Kuongororwa TB neMishonga Yekudzivirira TB (TPT)",
+      "summarySn": "TB chirwere chinowanzo bata vanorarama neHIV, asi chinodziviririka uye chinorapika zvachose. Zviratidzo zvinosanganisira kukosora, kudikitira usiku, kupisa muviri, uye kuonda.",
+      "actionSn": "Bvunza mukoti nezveTPT (mishonga inodzivirira TB) uye mhanya kukiriniki kana ukakosora kwemavhiki maviri.",
+      "titleNd": "Ukuhlolwa I-TB Lemithi Yokuvikela I-TB (TPT)",
+      "summaryNd": "I-TB ngumkhuhlane ojwayele ukuhlasela abaphila le-HIV, kodwa uyavikeleka njalo uyelapheka ngokupheleleyo. Izibonakaliso zigoqela ukukhwehlela, ukujuluka ebusuku, lokuncipha komzimba.",
+      "actionNd": "Buza umongi nge-TPT (imithi evikela i-TB) njalo uye ekiliniki nxa ukhwehlela okwamaviki amabili."
+    },
+    {
+      "id": "art-herbal-interactions",
+      "category": "HIV & Treatment Safety",
+      "badge": "Drug Interactions",
+      "ageGroups": [
+        "15-17",
+        "18-24",
+        "25+"
+      ],
+      "statuses": [
+        "living_with_hiv",
+        "hiv_negative",
+        "prefer_not"
+      ],
+      "sexes": [
+        "all"
+      ],
+      "roles": [
+        "youth_general",
+        "peer_supporter"
+      ],
+      "titleEn": "ART, Herbal Remedies & Supplement Interactions",
+      "summaryEn": "Some traditional herbs, weight-loss teas, activated charcoal, or high-dose supplements (like St. John's Wort or unprescribed multivitamins taken at the exact same minute) can block ART absorption or lower drug levels in your blood.",
+      "actionEn": "Never stop ART for herbal remedies; tell your nurse or pharmacist about any herbs or supplements you take so they can check for interactions.",
+      "titleSn": "Kudyidzana kweART neMishonga Yechivanhu / Supplements",
+      "summarySn": "Mimwe mishonga yechivanhu, masupplements, kana marasha (activated charcoal) zvinogona kuderedza simba reART muropa kana zvikatorwa pamwe chete.",
+      "actionSn": "Usambomira kunwa ART nekuda kwemishonga yechivanhu; udza mukoti kana pharmacist zvese zvaunonwa.",
+      "titleNd": "Ukuhlangana kwe-ART Lemithi Yesintu / Ama-Supplements",
+      "summaryNd": "Eminye imithi yesintu, ama-supplements, kumbe amalahle (activated charcoal) anganciphisa amandla e-ART egazini nxa ethathwa kanyekanye.",
+      "actionNd": "Ungayekeli ukunatha i-ART ngenxa yemithi yesintu; tshela umongi kumbe u-pharmacist konke okunathayo."
+    },
+    {
+      "id": "three-ps-prep-pep",
+      "category": "HIV Prevention",
+      "badge": "The 3Ps & Injectable PrEP",
+      "ageGroups": [
+        "15-17",
+        "18-24",
+        "25+"
+      ],
+      "statuses": [
+        "living_with_hiv",
+        "hiv_negative",
+        "prefer_not"
+      ],
+      "sexes": [
+        "all"
+      ],
+      "roles": [
+        "youth_general",
+        "peer_supporter"
+      ],
+      "titleEn": "The 3Ps: Oral & Injectable PrEP, PEP & PMTCT",
+      "summaryEn": "PrEP comes as daily pills or long-acting injections (like CAB-LA) taken before exposure. PEP is an emergency 28-day course started within 72 hours after exposure. PMTCT protects babies during pregnancy and breastfeeding.",
+      "actionEn": "Ask your youth-friendly clinic which PrEP option (oral or injectable) is available, or go within 72 hours for emergency PEP.",
+      "titleSn": "Nzira Nhatu (3Ps): PrEP (Mapiritsi neJekiseni), PEP nePMTCT",
+      "summarySn": "PrEP inowanikwa semapiritsi ezuva nezuva kana jekiseni (CAB-LA) usati wasangana nenjodzi. PEP inotangwa mukati memaawa 72 mushure menjodzi.",
+      "actionSn": "Bvunza kukiriniki nezvePrEP yemapiritsi kana yejekiseni, kana kuti mhanya mukati memaawa 72 kutora PEP.",
+      "titleNd": "Izindlela Ezintathu (3Ps): I-PrEP (Amaphilisi leJekiseni), PEP le-PMTCT",
+      "summaryNd": "I-PrEP itholakala njengamaphilisi ansuku zonke kumbe ijekiseni (CAB-LA) ungakahlangani lengozi. I-PEP iqalwa kungakedluli amahora angu-72 ngemva kwengozi.",
+      "actionNd": "Buza ekiliniki nge-PrEP yamaphilisi kumbe ejekiseni, kumbe uhambe kungakedluli amahora angu-72 ukuthatha i-PEP."
+    },
+    {
+      "id": "emtct-pmtct",
+      "category": "HIV & EMTCT",
+      "badge": "Maternal & Infant Health",
+      "ageGroups": [
+        "15-17",
+        "18-24",
+        "25+"
+      ],
+      "statuses": [
+        "living_with_hiv",
+        "hiv_negative",
+        "prefer_not"
+      ],
+      "sexes": [
+        "all"
+      ],
+      "roles": [
+        "youth_general",
+        "peer_supporter"
+      ],
+      "titleEn": "Elimination of Mother-to-Child Transmission (EMTCT / PMTCT)",
+      "summaryEn": "With early antenatal booking, daily ART adherence during pregnancy and breastfeeding, and infant prophylaxis, a parent living with HIV can give birth to and breastfeed an HIV-free baby.",
+      "actionEn": "Book antenatal care as soon as pregnancy is suspected, take ART daily without skipping, and ensure infant PCR testing at 6 weeks.",
+      "titleSn": "Kudzivirira Kutapurirwa Kwevana Kubva Kuna Amai (EMTCT / PMTCT)",
+      "summarySn": "Nekukurumidza kunyoresa pamuviri, kunwa ART mazuva ose panguva yekuzvitakura nekuyamwisa, uye mushonga wemwana, amai vanorarama neHIV vanogona kubereka mwana asina HIV.",
+      "actionSn": "Enda kukiriniki nekukasika kana wabata pamuviri, nwa ART zuva rega rega, uye ongororwa mwana aine mavhiki matanhatu.",
+      "titleNd": "Ukuvikela Ukutheleleka Komntwana Esuka Kumama (EMTCT / PMTCT)",
+      "summaryNd": "Ngokubhalisa masinyane ekiliniki nxa uzithwele, ukunatha i-ART nsuku zonke ngesikhathi sokuzithwala lokumunyisa, umama ophila le-HIV angabeletha umntwana ongelayo i-HIV.",
+      "actionNd": "Bhalisa ekiliniki masinyane nxa uzithwele, natha i-ART nsuku zonke, njalo uhlolise umntwana eselamaviki ayisithupha."
+    },
+    {
+      "id": "vmmc-testing-95",
+      "category": "HIV Prevention",
+      "badge": "95-95-95 Goals",
+      "ageGroups": [
+        "15-17",
+        "18-24",
+        "25+"
+      ],
+      "statuses": [
+        "living_with_hiv",
+        "hiv_negative",
+        "prefer_not"
+      ],
+      "sexes": [
+        "all"
+      ],
+      "roles": [
+        "youth_general",
+        "peer_supporter"
+      ],
+      "titleEn": "HIV Testing, VMMC & The 95-95-95 Targets",
+      "summaryEn": "Getting tested empowers you to know your status. Voluntary Medical Male Circumcision (VMMC) reduces female-to-male HIV acquisition risk by about 60%. Together, these power the global 95-95-95 targets (95% diagnosed, 95% on ART, 95% virally suppressed).",
+      "actionEn": "Get tested regularly and have free, frank discussions with partners about health and protection.",
+      "titleSn": "Kuongororwa HIV, VMMC neZvinangwa zve95-95-95",
+      "summarySn": "Kuongororwa kunokupa simba rekuziva hutano hwako. VMMC inoderedza njodzi yekubata HIV ne60%. Izvi zvinotsigira zvinangwa zve95-95-95.",
+      "actionSn": "Ongororwa HIV nguva nenguva uye kurukura pachena nemudiwa wako nezvehutano.",
+      "titleNd": "Ukuhlolwa I-HIV, I-VMMC le-95-95-95",
+      "summaryNd": "Ukuhlolwa kukunika amandla okwazi isimo sakho. I-VMMC yehlisa ingozi yokuthola i-HIV ngama-60%. Lokhu kusekela inhloso ye-95-95-95.",
+      "actionNd": "Hlolwa i-HIV njalonjalo njalo uxoxe ngokukhululekileyo lomlingani wakho ngezempilo."
+    },
+    {
+      "id": "blood-donation-hiv",
+      "category": "HIV & U=U",
+      "badge": "Important Distinction",
+      "ageGroups": [
+        "15-17",
+        "18-24",
+        "25+"
+      ],
+      "statuses": [
+        "living_with_hiv",
+        "hiv_negative",
+        "prefer_not"
+      ],
+      "sexes": [
+        "all"
+      ],
+      "roles": [
+        "youth_general",
+        "peer_supporter"
+      ],
+      "titleEn": "Can Someone Living with HIV Donate Blood (Even When Undetectable)?",
+      "summaryEn": "No. While U=U guarantees zero sexual transmission, donating blood transfers a large volume of blood directly into another person's bloodstream. Even at undetectable levels, tiny amounts of latent HIV can remain in blood cells, so blood services (including NBSZ) strictly defer anyone living with HIV to protect recipients.",
+      "actionEn": "Support blood drives in other vital ways—by mobilizing eligible friends, volunteering at donation campaigns, and sharing accurate U=U facts.",
+      "titleSn": "Munhu Anorarama neHIV Anogona Kupa Ropa Here (Kunyangwe Ari Undetectable)?",
+      "summarySn": "Kwete. Kunyangwe U=U ichireva kuti hapana njodzi yekutapurira pabonde, kupa ropa kunoisa ropa rakawanda mutsinga dzemumwe munhu, saka mabhanga eropa (seNBSZ) haabvumidze vanorarama neHIV kupa ropa.",
+      "actionSn": "Batsira mumabasa ekupa ropa nekusimudzira shamwari dzinokodzera kuti dzipe ropa uye nekudzidzisa chokwadi cheU=U.",
+      "titleNd": "Umuntu Ophila le-HIV Anganikela Ngegazi Na (Lanxa E-Undetectable)?",
+      "summaryNd": "Hatshi. Lanxa i-U=U itsho ukuthi igciwane alidluliselwa emacansini, ukunikela ngegazi kufaka igazi elinengi emzimbeni womunye umuntu, ngakho izibhedlela (le-NBSZ) azivumeli abaphila le-HIV ukunikela ngegazi.",
+      "actionNd": "Sekela imikhankaso yokunikela ngegazi ngokukhuthaza abangane abafaneleyo ukuthi banikele ngegazi."
+    },
+    {
+      "id": "contraception-family-planning",
+      "category": "SRHR & Contraception",
+      "badge": "Informed Choice",
+      "ageGroups": [
+        "15-17",
+        "18-24",
+        "25+"
+      ],
+      "statuses": [
+        "living_with_hiv",
+        "hiv_negative",
+        "prefer_not"
+      ],
+      "sexes": [
+        "all"
+      ],
+      "roles": [
+        "youth_general",
+        "peer_supporter"
+      ],
+      "titleEn": "Contraception & Emergency Contraception Options",
+      "summaryEn": "Modern contraception options include subdermal implants (3–5 years), IUDs (5–10 years), 3-month injectables, daily oral pills, and condoms. If unprotected sex or condom breakage happens, Emergency Contraceptive Pills ('Morning-After Pill') can prevent pregnancy if taken within 72–120 hours.",
+      "actionEn": "Remember: hormonal contraceptives prevent pregnancy, not STIs or HIV—pair them with condoms for dual protection.",
+      "titleSn": "Nzira Dzekuronga Mhuri neEmergency Pill",
+      "summarySn": "Nzira dzekuronga mhuri dzinosanganisira Jadelle/Implanon, loop (IUD), majekiseni emwedzi mitatu, mapiritsi ezuva nezuva, nemakondomu. Kana kondomu raputika, Emergency Pill inoshanda mukati memaawa 72–120.",
+      "actionSn": "Rangarira kuti mapiritsi ekuronga mhuri anodzivirira pamuviri chete, kwete HIV kana STIs—shandisa makondomu pamwe chete.",
+      "titleNd": "Izindlela Zokuhlela Imuli le-Emergency Pill",
+      "summaryNd": "Izindlela zokuhlela imuli zigoqela i-Jadelle/Implanon, i-loop (IUD), amajekiseni ezinyanga ezintathu, amaphilisi ansuku zonke, lamakhondomu. Nxa ikhondomu lidabukile, i-Emergency Pill isebenza kungakedluli amahora angu-72–120.",
+      "actionNd": "Khumbula ukuthi amaphilisi okuhlela imuli avikela ukuzithwala kuphela, hatshi i-HIV kumbe ama-STI—sebenzisa amakhondomu kanyekanye."
+    },
+    {
+      "id": "cervical-cancer-hpv",
+      "category": "SRHR & Screening",
+      "badge": "Preventive Care",
+      "ageGroups": [
+        "15-17",
+        "18-24",
+        "25+"
+      ],
+      "statuses": [
+        "living_with_hiv",
+        "hiv_negative",
+        "prefer_not"
+      ],
+      "sexes": [
+        "all"
+      ],
+      "roles": [
+        "youth_general",
+        "peer_supporter"
+      ],
+      "titleEn": "HPV Vaccination & Cervical Cancer Screening (VIAC)",
+      "summaryEn": "Human Papillomavirus (HPV) causes nearly all cervical cancers, and people with a cervix who are living with HIV face a higher risk. The HPV vaccine prevents infection, and free VIAC (Visual Inspection with Acetic Acid) screening detects early cell changes before cancer develops.",
+      "actionEn": "Ask your local clinic about HPV vaccination for adolescents and annual or routine VIAC screening.",
+      "titleSn": "Nhombai yeHPV neKuongororwa Gomarara reChibereko (VIAC)",
+      "summarySn": "Hutachiona hweHPV hunokonzera gomarara rechibereko, uye vakadzi vanorarama neHIV vari panjodzi huru. Nhombai yeHPV nekuongororwa (VIAC) zvinodzivirira gomarara iri.",
+      "actionSn": "Bvunza kukiriniki nezvenhombai yeHPV uye kuongororwa VIAC nguva nenguva.",
+      "titleNd": "Ijova le-HPV Lokuhlolwa Imvukuzane Yomlomo Wesibeletho (VIAC)",
+      "summaryNd": "Igciwane le-HPV libangela imvukuzane yomlomo wesibeletho, njalo abesifazane abaphila le-HIV basengozini enkulu. Ijova le-HPV lokuhlolwa (VIAC) kuvikela lumkhuhlane.",
+      "actionNd": "Buza ekiliniki ngejova le-HPV lokuhlolwa i-VIAC njalonjalo."
+    },
+    {
+      "id": "gbv-post-care-72h",
+      "category": "SRHR & Protection",
+      "badge": "Urgent 72h Care",
+      "ageGroups": [
+        "15-17",
+        "18-24",
+        "25+"
+      ],
+      "statuses": [
+        "living_with_hiv",
+        "hiv_negative",
+        "prefer_not"
+      ],
+      "sexes": [
+        "all"
+      ],
+      "roles": [
+        "youth_general",
+        "peer_supporter"
+      ],
+      "titleEn": "Post-GBV & Sexual Assault Care (The Critical 72-Hour Window)",
+      "summaryEn": "If someone experiences sexual violence or coercion, seeking medical care within 72 hours provides three vital protections: emergency PEP to prevent HIV, emergency contraception to prevent pregnancy, and presumptive STI treatment—plus confidential trauma counseling.",
+      "actionEn": "Go directly to a clinic or hospital One-Stop Centre without showering first if possible, and call Childline (116) or FACT (08080483).",
+      "titleSn": "Rubatsiro Rwekukurumidzira Mushure meMhirizhonga (Maawa 72)",
+      "summarySn": "Kana munhu asangana nemhirizhonga yepabonde, kuenda kuchipatara mukati memaawa 72 kunopa PEP yekudzivirira HIV, mapiritsi ekudzivirira pamuviri, nemishonga yeSTIs.",
+      "actionSn": "Enda kuchipatara nekukasika kana kufonera Childline (116) kana FACT (08080483).",
+      "titleNd": "Usizo Oluphuthumayo Ngemva Kodlakela Locansi (Amahora angu-72)",
+      "summaryNd": "Nxa umuntu ehlangane lodlakela locansi, ukuya esibhedlela kungakedluli amahora angu-72 kunika i-PEP yokuvikela i-HIV, amaphilisi okuvikela ukuzithwala, lemithi yama-STI.",
+      "actionNd": "Hamba esibhedlela masinyane kumbe utshayele i-Childline (116) kumbe i-FACT (08080483)."
+    },
+    {
+      "id": "lgbtqia-affirming-care",
+      "category": "SRHR & Identity",
+      "badge": "LGBTQIA+ Affirming",
+      "ageGroups": [
+        "15-17",
+        "18-24",
+        "25+"
+      ],
+      "statuses": [
+        "living_with_hiv",
+        "hiv_negative",
+        "prefer_not"
+      ],
+      "sexes": [
+        "all"
+      ],
+      "roles": [
+        "youth_general",
+        "peer_supporter"
+      ],
+      "titleEn": "Your Right to Stigma-Free, Affirming Care",
+      "summaryEn": "Every person—across all LGBTQIA+ identities—deserves respectful, confidential HIV, STI, and mental health care without judgment.",
+      "actionEn": "Connect with peer-led youth networks or trained focal clinics that respect your pronouns, identity, and privacy.",
+      "titleSn": "Kodzero Yako Yekurapwa Pasina Rusarura",
+      "summarySn": "Munhu wese—zvisinei nekuzivikanwa kwake—ane kodzero yekuwana rubatsiro rwehutano hweHIV, STIs, uye pfungwa zvine ruremekedzo.",
+      "actionSn": "Batana nemapoka evechidiki akadzidziswa anoremekedza hunhu hwako uye chakavanzika chako.",
+      "titleNd": "Ilungelo Lakho Lokwelatshwa Ngaphandle Kwibandlululo",
+      "summaryNd": "Wonke umuntu—kungakhathalekile ubulili kumbe ukuziveza kwakhe kwe-LGBTQIA+—ufanele ukuthola usizo lwezempilo ngokuhlonitshwa.",
+      "actionNd": "Xhumana lezinhlangano zabatsha eziqeqeshiweyo ezihlonipha isithunzi sakho lemfihlo yakho."
+    },
+    {
+      "id": "safer-intimacy-lube",
+      "category": "SRHR",
+      "badge": "Harm Reduction",
+      "ageGroups": [
+        "15-17",
+        "18-24",
+        "25+"
+      ],
+      "statuses": [
+        "living_with_hiv",
+        "hiv_negative",
+        "prefer_not"
+      ],
+      "sexes": [
+        "all"
+      ],
+      "roles": [
+        "youth_general",
+        "peer_supporter"
+      ],
+      "titleEn": "Water-Based Lubricant + Condoms",
+      "summaryEn": "Using water-based or silicone-based lubricant with condoms reduces friction and prevents breakage during intimacy.",
+      "actionEn": "Never use oil-based products (like Vaseline or lotion) with latex condoms, as oils weaken latex and cause tears.",
+      "titleSn": "Kushandisa Lubricant neMakondomu",
+      "summarySn": "Kushandisa water-based lubricant pamwe chete nemakondomu kunodzivirira kuti kondomu risabvaruke.",
+      "actionSn": "Usashandise mafuta akaita seVaseline pamakondomu e-latex nekuti anokonzera kuti abvaruke.",
+      "titleNd": "Ukusebenzisa I-Lubricant Lamakhondomu",
+      "summaryNd": "Ukusebenzisa i-water-based lubricant lamakhondomu kuvikela ukuthi ikhondomu lingadabuki ngesikhathi socansi.",
+      "actionNd": "Ungasebenzisi amafutha anjenge-Vaseline emakhondomini e-latex ngoba ayawadabula."
+    },
+    {
+      "id": "self-stigma-reframing",
+      "category": "Mental Health",
+      "badge": "Self-Compassion",
+      "ageGroups": [
+        "15-17",
+        "18-24",
+        "25+"
+      ],
+      "statuses": [
+        "living_with_hiv",
+        "hiv_negative",
+        "prefer_not"
+      ],
+      "sexes": [
+        "all"
+      ],
+      "roles": [
+        "youth_general",
+        "peer_supporter"
+      ],
+      "titleEn": "Breaking Free from Self-Stigma & Internalized Shame",
+      "summaryEn": "Self-stigma happens when we absorb unfair societal myths and blame ourselves for a health diagnosis, identity, or struggle. A medical condition or identity does not reduce your worth, intelligence, or future.",
+      "actionEn": "Replace harsh self-talk ('I am broken') with factual self-compassion ('I am managing my health with courage and science').",
+      "titleSn": "Kukunda Kuzvishora neKunyara (Self-Stigma)",
+      "summarySn": "Kuzvishora kunoitika kana tikatenda manyepo evanhu tikazvipa mhosva nekuda kwehutano hwedu. Hutano hwako hahuderedze kukosha kwako.",
+      "actionSn": "Zvikurudzire nemashoko echokwadi: 'Ndiri kuchengetedza hutano hwangu neushingi nesainzi.'",
+      "titleNd": "Ukunqoba Ukuzibukela Phansi Lenhloni (Self-Stigma)",
+      "summaryNd": "Ukuzibukela phansi kwenzakala nxa sikholwa amanga abantu sizisole ngesimo sethu sempilo. Isimo sempilo asinciphisi isithunzi sakho.",
+      "actionNd": "Zikhuthaze ngamazwi eqiniso: 'Nginakekela impilo yami ngesibindi lolwazi.'"
+    },
+    {
+      "id": "five-four-three-grounding",
+      "category": "Mental Health",
+      "badge": "Anxiety & Trauma Tool",
+      "ageGroups": [
+        "15-17",
+        "18-24",
+        "25+"
+      ],
+      "statuses": [
+        "living_with_hiv",
+        "hiv_negative",
+        "prefer_not"
+      ],
+      "sexes": [
+        "all"
+      ],
+      "roles": [
+        "youth_general",
+        "peer_supporter"
+      ],
+      "titleEn": "The 5-4-3-2-1 Sensory Grounding Technique for Panic",
+      "summaryEn": "When panic, flashbacks, or overwhelming anxiety hit, your brain gets stuck in 'fight-or-flight.' Naming physical surroundings anchors your nervous system back to safety in the present moment.",
+      "actionEn": "Name 5 things you see, 4 things you can touch, 3 things you hear, 2 things you smell, and 1 slow deep breath.",
+      "titleSn": "Nzira ye5-4-3-2-1 Yekudzikamisa Pfungwa",
+      "summarySn": "Kana kutya kana kufunganya kwanyanya, kushandisa pfungwa dzako kutarisa zvakakupoteredza kunodzikamisa hana yako nekukasika.",
+      "actionSn": "Doma zvinhu 5 zvaunoona, 4 zvaunobata, 3 zvaunonzwa, 2 zvaunonhuwidza, uye fema kamwe zvakadzama.",
+      "titleNd": "Indlela ye-5-4-3-2-1 Yokwehlisa Ukwesaba",
+      "summaryNd": "Nxa ukwesaba kumbe ukukhathazeka kukhuphuka, ukunanzelela izinto ezikuzungezileyo kwehlisa ukushaya kwenhliziyo masinyane.",
+      "actionNd": "Bala izinto ezi-5 ozibonayo, ezi-4 ozithintayo, ezi-3 ozizwayo, ezi-2 ozihogelayo, njalo uphefumule kanye kancane."
+    },
+    {
+      "id": "substance-use-mental-health",
+      "category": "Mental Health & Harm Reduction",
+      "badge": "Clear Mind",
+      "ageGroups": [
+        "15-17",
+        "18-24",
+        "25+"
+      ],
+      "statuses": [
+        "living_with_hiv",
+        "hiv_negative",
+        "prefer_not"
+      ],
+      "sexes": [
+        "all"
+      ],
+      "roles": [
+        "youth_general",
+        "peer_supporter"
+      ],
+      "titleEn": "Alcohol, Substances, Mental Health & Treatment Adherence",
+      "summaryEn": "Using alcohol or drugs to numb stress often worsens anxiety and depression the next day, disrupts sleep, and makes it easy to miss ART/PrEP doses or forget condom use.",
+      "actionEn": "If you drink, never skip your ART dose—alcohol does not cancel out HIV medication, so keep taking your pills on schedule.",
+      "titleSn": "Doro, Zvinodhaka, Hutano hwePfungwa neART",
+      "summarySn": "Kushandisa doro kana zvinodhaka kuderedza kushushikana kunowedzera kufunganya mangwana acho uye kunokanganisa kunwa mapiritsi nenguva.",
+      "actionSn": "Kana wakanwa doro, usamborega kunwa ART yako—doro haridzime mushonga, saka ramba uchinwa panguva yako.",
+      "titleNd": "Utshwala, Izidakamizwa, Impilo Yengqondo le-ART",
+      "summaryNd": "Ukusebenzisa utshwala kumbe izidakamizwa ukuqeda ukukhathazeka kwandisa ukudana ngakusasa njalo kwenza ukhohlwe amaphilisi akho.",
+      "actionNd": "Nxa unathe utshwala, ungayekeli ukunatha i-ART yakho—utshwala abucimi imithi, ngakho qhubeka unatha ngesikhathi."
+    },
+    {
+      "id": "burnout-grounding",
+      "category": "Mental Health",
+      "badge": "Self-Care",
+      "ageGroups": [
+        "15-17",
+        "18-24",
+        "25+"
+      ],
+      "statuses": [
+        "living_with_hiv",
+        "hiv_negative",
+        "prefer_not"
+      ],
+      "sexes": [
+        "all"
+      ],
+      "roles": [
+        "youth_general",
+        "peer_supporter"
+      ],
+      "titleEn": "Overcoming Pill Fatigue & Emotional Burnout",
+      "summaryEn": "Feeling tired of daily routines is a normal human emotion—not a personal failure.",
+      "actionEn": "Pair your daily dose with an existing habit and use the 60-Second Calm Grounding tool whenever anxiety spikes.",
+      "titleSn": "Kukunda Kuneta Nekunwa Mapiritsi",
+      "summarySn": "Kunzwa kuneta nemabasa ezuva nezuva manzwiro evanhu vose—hazvirevi kuti wakundikana.",
+      "actionSn": "Batanidza nguva yekunwa mapiritsi ako nechimwe chinhu chaunoita zuva rega rega, uye shandisa nzira yekufema zvinyoronyoro.",
+      "titleNd": "Ukunqoba Ukudinwa Ngokunatha Amaphilisi",
+      "summaryNd": "Ukuzwa ukudinwa yimisebenzi yansuku zonke yimizwa ejwayelekileyo yabantu—akutsho ukuthi wehlulekile.",
+      "actionNd": "Hlanganisa isikhathi sokunatha amaphilisi akho lomkhuba wansuku zonke njalo usebenzise indlela yokuphefumula kancane."
+    },
+    {
+      "id": "free-frank-discussions",
+      "category": "SRHR & Communication",
+      "badge": "Healthy Relationships",
+      "ageGroups": [
+        "15-17",
+        "18-24",
+        "25+"
+      ],
+      "statuses": [
+        "living_with_hiv",
+        "hiv_negative",
+        "prefer_not"
+      ],
+      "sexes": [
+        "all"
+      ],
+      "roles": [
+        "youth_general",
+        "peer_supporter"
+      ],
+      "titleEn": "Free & Frank Discussions About Testing, Consent & Boundaries",
+      "summaryEn": "Open, honest conversations with partners and trusted caregivers remove guesswork around HIV testing, condom use, contraception, and personal boundaries.",
+      "actionEn": "Choose a calm, private moment outside the bedroom to talk openly about mutual testing and protection.",
+      "titleSn": "Kukurukura Pachena NezveHutano neKodzero",
+      "summarySn": "Kukurukura pachena nemudiwa wako kana vabereki vanovimbika kunobvisa kutya panyaya dzekuongororwa HIV nekushandisa makondomu.",
+      "actionSn": "Sarudza nguva yakadzikama yekukurukura nemudiwa wako nezvekuongororwa pamwe chete.",
+      "titleNd": "Ukuxoxa Ngokukhululekileyo Ngezempilo Lamalungelo",
+      "summaryNd": "Ukuxoxa ngokukhululekileyo lomlingani wakho kumbe abazali abathembekileyo kususa ukwesaba ngokuhlolwa i-HIV lamakhondomu.",
+      "actionNd": "Khetha isikhathi esizolileyo sokuxoxa lomlingani wakho ngokuhlolwa kanye lokuzivikela."
+    },
+    {
+      "id": "menstrual-srhr",
+      "category": "SRHR",
+      "badge": "Body Literacy",
+      "ageGroups": [
+        "15-17",
+        "18-24",
+        "25+"
+      ],
+      "statuses": [
+        "living_with_hiv",
+        "hiv_negative",
+        "prefer_not"
+      ],
+      "sexes": [
+        "all"
+      ],
+      "roles": [
+        "youth_general",
+        "peer_supporter"
+      ],
+      "titleEn": "Cycle Changes, Stress & Contraception",
+      "summaryEn": "Stress, illness, and starting new medications or contraceptives can temporarily shift your menstrual cycle timing or flow.",
+      "actionEn": "Use the Tracker tab to log cycle patterns for 2–3 months so you can share accurate notes with a clinician.",
+      "titleSn": "Shanduko Dzokutevera & Kuronga Mhuri",
+      "summarySn": "Kushushikana, kurwara, kana kutanga nzira dzekuronga mhuri zvinogona kushandura mazuva ako ekutevera kwechinguva.",
+      "actionSn": "Shandisa Tracker kunyora mazuva ako kwemwedzi miviri kana mitatu kuti ugone kutsanangurira mukoti.",
+      "titleNd": "Izinguquko Zokuya Esikhathini Lokuhlela Imuli",
+      "summaryNd": "Ukukhathazeka, ukugula, kumbe ukuqala indlela zokuhlela imuli kungaguqula amalanga akho okuya esikhathini okwesikhatshana.",
+      "actionNd": "Sebenzisa i-Tracker ukubhala amalanga akho okwenyanga ezimbili kumbe ezintathu ukuze ubonise umongi."
+    },
+    {
+      "id": "sti-asymptomatic",
+      "category": "SRHR",
+      "badge": "Screening",
+      "ageGroups": [
+        "15-17",
+        "18-24",
+        "25+"
+      ],
+      "statuses": [
+        "living_with_hiv",
+        "hiv_negative",
+        "prefer_not"
+      ],
+      "sexes": [
+        "all"
+      ],
+      "roles": [
+        "youth_general",
+        "peer_supporter"
+      ],
+      "titleEn": "Many STIs Have Zero Symptoms",
+      "summaryEn": "Infections like chlamydia or gonorrhea often show no pain or discharge at first, yet untreated STIs affect long-term health.",
+      "actionEn": "Make routine STI check-ups a normal part of self-care every 6 to 12 months—most STIs are easily cured.",
+      "titleSn": "Zvirwere Zvepabonde Zvizhinji Hazviratidze Zviratidzo",
+      "summarySn": "Zvirwere zvepabonde zvizhinji hazvirwadze pakutanga, asi zvinogona kukanganisa hutano kana zvikasakurumidza kurapwa.",
+      "actionSn": "Ongororwa zvirwere zvepabonde mwedzi mitanhatu kana gumi nemiviri yega yega.",
+      "titleNd": "Izifo Zocansi Ezinengi Azibonakali Ekuqaleni",
+      "summaryNd": "Izifo zocansi ezinengi azibuhlungu ekuqaleni, kodwa zingalimaza impilo yakho nxa zingelashwanga masinyane.",
+      "actionNd": "Hlolwa izifo zocansi njalo ngemva kwenyanga eziyisithupha kumbe ezilitshumi lambili."
+    },
+    {
+      "id": "consent-boundaries",
+      "category": "SRHR & Rights",
+      "badge": "Healthy Boundaries",
+      "ageGroups": [
+        "15-17",
+        "18-24",
+        "25+"
+      ],
+      "statuses": [
+        "living_with_hiv",
+        "hiv_negative",
+        "prefer_not"
+      ],
+      "sexes": [
+        "all"
+      ],
+      "roles": [
+        "youth_general",
+        "peer_supporter"
+      ],
+      "titleEn": "Consent Is Enthusiastic, Ongoing & Reversible",
+      "summaryEn": "Saying yes once does not mean saying yes forever. You have the right to pause or stop at any moment in any relationship.",
+      "actionEn": "Communicate your boundaries clearly and reach out to trusted support if anyone pressures or coerces you.",
+      "titleSn": "Mvumo Inofanira Kuva Yekuzvidira & Inochinja",
+      "summarySn": "Kubvuma kamwe hazvirevi kubvuma nguva dzose. Une kodzero yekuti kwete chero nguva ipi zvayo.",
+      "actionSn": "Taura zvaunoda zvakajeka uye tsvaga rubatsiro kana mumwe munhu achikumanikidza.",
+      "titleNd": "Imvumo Kumele Ibe Ngokuzithandela Njalo Iyatshintsha",
+      "summaryNd": "Ukuvuma kanye akutsho ukuvuma njalo. Ulelungelo lokuthi hatshi loba nini ebudlelwaneni.",
+      "actionNd": "Khuluma imingcele yakho ngokucacileyo njalo ucele usizo nxa umuntu ekuphoqa."
+    }
+  ]
+}

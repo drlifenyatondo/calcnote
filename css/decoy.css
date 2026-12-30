@@ -1,0 +1,185 @@
+/* Core App Shell & View Switching */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background-color: #0f172a;
+  color: #f8fafc;
+  height: 100dvh;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+}
+
+.app-view {
+  width: 100%;
+  max-width: 480px;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background-color: #1e293b;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* Decoy Top Bar */
+.decoy-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 18px;
+  background-color: #0f172a;
+  border-bottom: 1px solid #334155;
+}
+
+.decoy-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #94a3b8;
+  letter-spacing: 0.5px;
+}
+
+.decoy-mode-btn {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+/* Calculator Decoy */
+.calc-display {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-end;
+  padding: 20px;
+  background-color: #0f172a;
+  word-break: break-all;
+}
+
+.calc-history {
+  font-size: 1rem;
+  color: #64748b;
+  min-height: 24px;
+  margin-bottom: 6px;
+}
+
+.calc-output {
+  font-size: 3rem;
+  font-weight: 300;
+  color: #f8fafc;
+}
+
+.calc-keypad {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  padding: 16px;
+  background-color: #1e293b;
+}
+
+.calc-key {
+  aspect-ratio: 1.15;
+  border: none;
+  border-radius: 14px;
+  font-size: 1.4rem;
+  font-weight: 500;
+  background-color: #334155;
+  color: #f8fafc;
+  cursor: pointer;
+  transition: transform 0.08s ease, background-color 0.15s ease;
+}
+
+.calc-key:active {
+  transform: scale(0.95);
+  background-color: #475569;
+}
+
+.calc-key.operator {
+  background-color: #0284c7;
+  color: #ffffff;
+}
+
+.calc-key.clear {
+  background-color: #475569;
+  color: #fda4af;
+}
+
+.calc-key.equals {
+  background-color: #d97706;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+/* Notes Decoy */
+.notes-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  gap: 12px;
+  overflow-y: auto;
+}
+
+.note-title-input,
+.note-body-input {
+  width: 100%;
+  background-color: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  padding: 12px 14px;
+  color: #f8fafc;
+  font-size: 1rem;
+}
+
+.note-body-input {
+  min-height: 130px;
+  resize: none;
+}
+
+.decoy-action-btn {
+  background-color: #0284c7;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.saved-notes-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.saved-note-item {
+  background-color: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  padding: 10px 14px;
+}
+
+.saved-note-item h4 {
+  font-size: 0.95rem;
+  color: #e2e8f0;
+  margin-bottom: 4px;
+}
+
+.saved-note-item p {
+  font-size: 0.85rem;
+  color: #94a3b8;
+}

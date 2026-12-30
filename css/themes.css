@@ -1,0 +1,115 @@
+/* Theme 1: Clean Daylight (Light Mode - 0 XP) */
+#view-vault.theme-light {
+  background-color: #f1f5f9;
+  color: #0f172a;
+}
+#view-vault.theme-light .vault-header,
+#view-vault.theme-light .vault-nav {
+  background-color: #ffffff;
+  border-color: #cbd5e1;
+}
+#view-vault.theme-light .vault-card {
+  background-color: #ffffff;
+  border-color: #cbd5e1;
+  color: #0f172a;
+}
+#view-vault.theme-light .highlight-card {
+  background: linear-gradient(145deg, #ffffff 0%, #e0f2fe 100%);
+  border-color: #0284c7;
+}
+#view-vault.theme-light .vault-card h3,
+#view-vault.theme-light .referral-item h4,
+#view-vault.theme-light .achievement-tile h4 {
+  color: #0f172a;
+}
+#view-vault.theme-light .card-sub,
+#view-vault.theme-light .guide-body,
+#view-vault.theme-light .referral-item p {
+  color: #475569;
+}
+#view-vault.theme-light .mood-btn,
+#view-vault.theme-light .srhr-chip,
+#view-vault.theme-light .referral-item,
+#view-vault.theme-light .achievement-tile,
+#view-vault.theme-light .decision-box,
+#view-vault.theme-light .vault-search-input {
+  background-color: #f8fafc;
+  border-color: #cbd5e1;
+  color: #1e293b;
+}
+#view-vault.theme-light .guide-action-box {
+  background-color: #ccfbf1;
+  color: #115e59;
+}
+
+/* Theme 2: Emerald Sanctuary (Unlocks at 100 XP / Level 2) */
+#view-vault.theme-emerald {
+  background-color: #022c22;
+}
+#view-vault.theme-emerald .vault-header,
+#view-vault.theme-emerald .vault-nav,
+#view-vault.theme-emerald .vault-card {
+  background-color: #064e3b;
+  border-color: #047857;
+}
+#view-vault.theme-emerald .highlight-card {
+  background: linear-gradient(145deg, #064e3b 0%, #065f46 100%);
+  border-color: #34d399;
+}
+#view-vault.theme-emerald .guide-cat-tag,
+#view-vault.theme-emerald .nav-btn.active {
+  color: #34d399;
+  border-top-color: #34d399;
+}
+#view-vault.theme-emerald .primary-btn,
+#view-vault.theme-emerald .adherence-btn.logged {
+  background-color: #059669;
+}
+
+/* Theme 3: Sunset Horizon (Unlocks at 200 XP / Level 3) */
+#view-vault.theme-sunset {
+  background-color: #1f122b;
+}
+#view-vault.theme-sunset .vault-header,
+#view-vault.theme-sunset .vault-nav,
+#view-vault.theme-sunset .vault-card {
+  background-color: #2e1a47;
+  border-color: #5b21b6;
+}
+#view-vault.theme-sunset .highlight-card {
+  background: linear-gradient(145deg, #2e1a47 0%, #4c1d95 100%);
+  border-color: #f59e0b;
+}
+#view-vault.theme-sunset .guide-cat-tag,
+#view-vault.theme-sunset .nav-btn.active {
+  color: #fbbf24;
+  border-top-color: #fbbf24;
+}
+#view-vault.theme-sunset .primary-btn,
+#view-vault.theme-sunset .adherence-btn.logged {
+  background-color: #d97706;
+}
+
+/* Theme 4: Pride & Affirmation (Unlocks at 300 XP / Level 4) */
+#view-vault.theme-pride {
+  background-color: #17153b;
+}
+#view-vault.theme-pride .vault-header,
+#view-vault.theme-pride .vault-nav,
+#view-vault.theme-pride .vault-card {
+  background-color: #2e236c;
+  border-color: #7e22ce;
+}
+#view-vault.theme-pride .highlight-card {
+  background: linear-gradient(135deg, #2e236c 0%, #831843 100%);
+  border-color: #f472b6;
+}
+#view-vault.theme-pride .guide-cat-tag,
+#view-vault.theme-pride .nav-btn.active {
+  color: #f472b6;
+  border-top-color: #f472b6;
+}
+#view-vault.theme-pride .primary-btn,
+#view-vault.theme-pride .adherence-btn.logged {
+  background-color: #db2777;
+}
