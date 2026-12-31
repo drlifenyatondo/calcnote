@@ -1,4 +1,4 @@
-const CACHE_NAME = 'calcnote-stealth-v7';
+const CACHE_NAME = 'calcnote-stealth-v8';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
@@ -21,7 +21,8 @@ const ASSETS_TO_CACHE = [
   './data/content-en.json',
   './assets/icons/icon-192.png',
   './assets/icons/icon-512.png',
-  './assets/images/founder.jpg'
+  './assets/images/founder.jpg',
+  './404.html'
 ];
 
 self.addEventListener('install', (event) => {
