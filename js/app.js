@@ -6,6 +6,7 @@ import { renderGuides } from './guides.js';
 import { renderToolkit } from './toolkit.js';
 import { renderQuiz } from './quiz.js';
 import { renderAbout, applyVaultTheme } from './about.js';
+import { initInstallBanner } from './install.js';
 
 let currentUser = null;
 
@@ -18,7 +19,6 @@ function switchView(viewId) {
 function unlockVault() {
   if (!currentUser) return;
 
-  // Apply the user's unlocked XP theme
   applyVaultTheme(currentUser.theme);
 
   document.getElementById('vault-greeting').textContent = `Stealth Hub (${currentUser.ageGroup})`;
@@ -53,6 +53,9 @@ async function bootstrap() {
   if ('serviceWorker' in navigator) {
     navigator.serviceWorker.register('./sw.js').catch(() => { });
   }
+
+  // Initialize disguised Android & iOS Home Screen Install Banner
+  initInstallBanner();
 
   currentUser = await getUserProfile();
 
